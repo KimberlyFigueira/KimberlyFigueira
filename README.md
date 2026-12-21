@@ -5,11 +5,13 @@
 ![KimberlyFigueira's Streak](https://github-readme-streak-stats.herokuapp.com/?user=KimberlyFigueira&theme=tokyonight&hide_border=true)
 
 <div style="display: inline_block"><br>
-  <img align="center" alt="Kim-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="Kim-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Kim-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="Kim-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-  <img align="right" alt="Rafa-pic" height="150" style="border-radius:50px;" src="https://user-images.githubusercontent.com/77189081/226730673-e52f0c58-d733-44f0-a410-75afdd1ff2ce.png">
+  <img align="center" alt="Kim-SQL" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg"/>
+  <img align="center" alt="Kim-colab" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/googlecolab/googlecolab-original.svg"/>
+  <img align="center" alt="Kim-pandas" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original-wordmark.svg"/>
+  <img align="right" alt="Kim-pic" height="150" style="border-radius:50px;" src="https://user-images.githubusercontent.com/77189081/226730673-e52f0c58-d733-44f0-a410-75afdd1ff2ce.png">
 </div>
 <hr>
 
