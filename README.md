@@ -1,8 +1,8 @@
 ### Oi pessoal! Eu sou a Kimberly, e sejam bem-vindos ao meu GitHub 👋
 <hr>
 
-<img width="48%" align=left src="https://github-readme-stats-sigma-five.vercel.app/api?username=KimberlyFigueira&show_icons=true&theme=tokyonight">
-<img width="29%" height="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=KimberlyFigueira&hide_progress=true&theme=tokyonight">
+![KimberlyFigueira's Stats](https://github-readme-stats.vercel.app/api?username=KimberlyFigueira&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![KimberlyFigueira's Streak](https://github-readme-streak-stats.herokuapp.com/?user=KimberlyFigueira&theme=tokyonight&hide_border=true)
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Kim-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
